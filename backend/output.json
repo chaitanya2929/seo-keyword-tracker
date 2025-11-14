@@ -1,0 +1,36 @@
+{
+  "mode": "analyze",
+  "kpis": {
+    "total": 50,
+    "alerts": 7,
+    "improved": 14,
+    "unchanged": 12
+  },
+  "rows": [
+    {
+      "keyword": "best forex trading strategy",
+      "previous_rank": 7,
+      "current_rank": 11,
+      "change": 4,
+      "severity": "High",
+      "suggestion": "Refresh content and add a few internal links.",
+      "focus_score": 0.92
+    }
+  ],
+  "top_drops": [{ "keyword": "forex 1 minute strategy", "change": 8 }],
+  "top_gains": [{ "keyword": "how to read candlesticks", "change": -7 }],
+
+  "rewritten_titles": [
+    "Best Forex Strategy - Updated Price Action Guide",
+    "Forex Strategy for Consistent Profits"
+  ],
+
+  "faqs": "Q: What is price action trading?\nA: Price action uses chart movement to guide decisions.",
+
+  "content_gaps": [
+    "Add examples of institutional trading zones",
+    "Explain liquidity sweeps with diagrams"
+  ],
+
+  "rewritten_copy": "This strategy focuses on identifying market structure and confirming with trend strength."
+}

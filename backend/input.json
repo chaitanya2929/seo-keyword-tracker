@@ -1,0 +1,23 @@
+{
+  "mode": "analyze", 
+  "file": "seo_keywords.csv",
+  "drop_threshold": 3,
+  "improve_threshold": 2,
+  "brand_terms": "brand, company",
+  "use_focus_score": true,
+
+  "keyword": "forex trading strategy",
+  "current_title": "Best Forex Strategy Guide",
+
+  "context": "This page discusses price action trading techniques.",
+
+  "our_text": "We teach basic swing trading methods.",
+  "competitor_1": "Competitor teaches advanced supply-demand models.",
+  "competitor_2": "",
+  "competitor_3": "",
+
+  "current_copy": "Our trading course helps beginners get started.",
+  "tone": "professional",
+  "length": "short",
+  "audience": "beginners"
+}
